@@ -24,7 +24,7 @@ cette plateforme intervenant lors de l'execution d'un test de performance [^1].
 
 Une  fois connecte a la plateforme Jenkins cf image suivante
 
-![Liste des projets Jenkins](jenkins-main.png)
+![Liste des projets Jenkins](jenkins_main.png)
 
 Nous devons selectionner et configurer un run comme le montre la figure suivante
 
