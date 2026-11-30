@@ -70,7 +70,8 @@ Avec une seule machine jouant de nombreux roles a savoir:
 - collecte influx
 - poste de travail
 
-la plateforme actuelle ne peut pretendre a delivrer de tres fortes charges pour certaines applications le necessitant (portail avec les formations IA par exemple). Ce type de profils  de charge necessiterait de multiples injecteurs dedies , la  plateforme actuelle est batie pour n'en accueillir qu'un (un injecteur co localise avec les limitations inherentes (CPU, nombre de processus,charge reseau).
+la plateforme actuelle ne peut pretendre a delivrer de tres fortes charges pour certaines applications le necessitant (portail avec les formations IA par exemple). 
+Ce type de profils  de charge necessiterait de multiples injecteurs dedies , la  plateforme actuelle est batie pour n'en accueillir qu'un (un injecteur co-localise avec les limitations inherentes en termes deCPU, nombre de processus,charge reseau).
 
 ### Reutilisation 
 La structuration du formulaire Jenkins permettant de lancer les executions melange divers themes:
@@ -84,7 +85,7 @@ Ce manque de separation nuit gravement au lancement par des profils non techniqu
 Il  faudrait etablir des refentiels (catalogue de profil de test et autres) permettant de choisir et non d'entrer des donnees.
 Ces referentiels pourraient etre stockes dans une base interne ou dans un repository git.
 
-** Il s'agit la de simplifier l'usage et de creer au fil de l'eau un catalogue de profils techniques reutilisables.**
+**Il s'agit la de simplifier l'usage et de creer au fil de l'eau un catalogue de profils techniques reutilisables.**
 
 ### Historisation
 
