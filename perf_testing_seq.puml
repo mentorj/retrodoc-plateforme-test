@@ -1,0 +1,40 @@
+@startuml
+title: tester une application (App) via 1 projet Jenkins existant
+autonumber
+actor Jenkins as ci
+actor User as user
+actor JMeter as perf
+actor App as app
+user -> ci :login
+ci -> user :result
+user -> ci : selectProject
+user -> ci : fillForm
+note bottom 
+le formulaire a ete creee au prealable.
+il contient les informations telles que le scenario, 
+les vusers etc..
+end note
+ci -> ci : createEnvData
+note bottom
+les valeurs saisies sont sauvegardees en tant que 
+variables d'environnement pour etre ensuite passees
+a JMeter (cf 12 factor, approche securite dans le cloud)
+end note
+ci -> perf : launchJmeter
+note bottom
+lancement via script
+actuellement 1 seul worker sur la meme machine.
+end note
+perf -> app : runRequests
+app -> perf : httpReturnCode
+perf -> perf : colectData
+note bottom
+creation du doc .jtl et du log JMeter
+end note
+perf -> ci : return
+ci -> ci : finalizeRun
+note right
+stockage du run de perf et nettoyage
+des fichiers inutiles
+end note
+@enduml

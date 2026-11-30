@@ -1,0 +1,24 @@
+@startuml
+[Jenkins] as jenkins
+[Jmeter] as jmeter
+[Infux] as influx
+[Grafana] as graf
+
+note top of jenkins
+Orchestration et definition des executions de tests.
+end note
+
+note bottom  of jmeter
+Execution et definition des scenarios de test.
+end note
+
+note top of influx
+Collecte et stockage de metriques sur les composantes techniques
+d'une application.
+end note
+
+note bottom of graf
+Affichage graphique des metriques recoltees.
+end note
+
+@enduml
